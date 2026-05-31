@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TasteHub Melbourne | Recommend</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">TasteHub Melbourne</a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="restaurants.html">Restaurants</a></li>
+            <li><a href="recommend.html" class="active">Recommend</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="reservation.html">Reservation</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-banner">
+        <h1>Find Your Perfect Restaurant</h1>
+        <p>Answer three quick questions and receive a suitable restaurant recommendation.</p>
+    </section>
+
+    <section class="form-section">
+        <form id="recommendForm" class="main-form">
+            <label for="diet">Dietary Preference</label>
+            <select id="diet" name="diet">
+                <option value="">Select dietary preference</option>
+                <option value="vegan">Vegan</option>
+                <option value="halal">Halal</option>
+                <option value="none">None</option>
+            </select>
+
+            <label for="budget">Budget Range</label>
+            <select id="budget" name="budget">
+                <option value="">Select budget</option>
+                <option value="low">$25–$40</option>
+                <option value="medium">$40–$60</option>
+                <option value="high">$60+</option>
+            </select>
+
+            <label for="purpose">Dining Purpose</label>
+            <select id="purpose" name="purpose">
+                <option value="">Select dining purpose</option>
+                <option value="family">Family</option>
+                <option value="date">Date</option>
+                <option value="business">Business</option>
+            </select>
+
+            <button type="submit" class="btn primary-btn">Get Recommendation</button>
+        </form>
+
+        <div id="recommendResult" class="result-box">
+            <h2>Your recommendation will appear here.</h2>
+            <p>Please complete the form above.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 TasteHub Melbourne. Created for COS10005 Web Development Assignment 2.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

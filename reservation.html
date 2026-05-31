@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TasteHub Melbourne | Reservation</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">TasteHub Melbourne</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="restaurants.html">Restaurants</a></li>
+            <li><a href="recommend.html">Recommend</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="reservation.html" class="active">Reservation</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-banner">
+        <h1>Make a Reservation</h1>
+        <p>Book your preferred restaurant and choose your deposit method.</p>
+    </section>
+
+    <section class="form-section">
+        <form id="reservationForm" class="main-form" method="post"
+              action="http://mercury.swin.edu.au/it000000/cos10005/regtest.php" novalidate>
+
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" name="fullName">
+            <p class="error-message" id="fullNameError"></p>
+
+            <label for="reservationEmail">Email Address</label>
+            <input type="email" id="reservationEmail" name="reservationEmail">
+            <p class="error-message" id="reservationEmailError"></p>
+
+            <label for="reservationPhone">Phone Number</label>
+            <input type="text" id="reservationPhone" name="reservationPhone">
+            <p class="error-message" id="reservationPhoneError"></p>
+
+            <label for="restaurantSelect">Restaurant Selection</label>
+            <select id="restaurantSelect" name="restaurantSelect">
+                <option value="">Select restaurant</option>
+                <option value="La Piazza">La Piazza</option>
+                <option value="Sakura House">Sakura House</option>
+                <option value="Spice Garden">Spice Garden</option>
+                <option value="Green Table">Green Table</option>
+                <option value="Ocean Grill">Ocean Grill</option>
+                <option value="Amber Room">Amber Room</option>
+            </select>
+            <p class="error-message" id="restaurantSelectError"></p>
+
+            <label for="reservationDate">Reservation Date</label>
+            <input type="date" id="reservationDate" name="reservationDate">
+            <p class="error-message" id="reservationDateError"></p>
+
+            <label for="reservationTime">Reservation Time</label>
+            <input type="time" id="reservationTime" name="reservationTime">
+            <p class="error-message" id="reservationTimeError"></p>
+
+            <label for="people">Number of People</label>
+            <input type="number" id="people" name="people" min="1">
+            <p class="error-message" id="peopleError"></p>
+
+            <label for="specialRequests">Special Requests</label>
+            <textarea id="specialRequests" name="specialRequests" rows="4"></textarea>
+
+            <label for="depositAmount">Deposit Amount</label>
+            <input type="text" id="depositAmount" name="depositAmount" readonly>
+
+            <label for="depositMethod">Deposit Method</label>
+            <select id="depositMethod" name="depositMethod">
+                <option value="">Select deposit method</option>
+                <option value="voucher">Voucher</option>
+                <option value="online">Online Payment</option>
+            </select>
+            <p class="error-message" id="depositMethodError"></p>
+
+            <div id="voucherBox" class="hidden">
+                <label for="voucherCode">Voucher Code</label>
+                <input type="text" id="voucherCode" name="voucherCode" placeholder="12 digit voucher code">
+            </div>
+
+            <div id="cardBox" class="hidden">
+                <label for="cardNumber">Credit Card Number</label>
+                <input type="text" id="cardNumber" name="cardNumber" placeholder="Visa/MC 16 digits or Amex 15 digits">
+                <p class="error-message" id="cardNumberError"></p>
+            </div>
+
+            <label for="billingEmail">Billing Email Address</label>
+            <input type="email" id="billingEmail" name="billingEmail">
+
+            <label class="checkbox-label">
+                <input type="checkbox" id="sameEmail"> Same as email address
+            </label>
+            <p class="error-message" id="billingEmailError"></p>
+
+            <button type="submit" class="btn primary-btn">Submit Reservation</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 TasteHub Melbourne. Created for COS10005 Web Development Assignment 2.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

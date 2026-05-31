@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TasteHub Melbourne | Register</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">TasteHub Melbourne</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="restaurants.html">Restaurants</a></li>
+            <li><a href="recommend.html">Recommend</a></li>
+            <li><a href="register.html" class="active">Register</a></li>
+            <li><a href="reservation.html">Reservation</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-banner">
+        <h1>Create Your Account</h1>
+        <p>Register to make your dining discovery and reservation experience easier.</p>
+    </section>
+
+    <section class="form-section">
+        <form id="registerForm" class="main-form" novalidate>
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username">
+            <p class="error-message" id="usernameError"></p>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email">
+            <p class="error-message" id="emailError"></p>
+
+            <label for="phone">Phone Number</label>
+            <input type="text" id="phone" name="phone">
+            <p class="error-message" id="phoneError"></p>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password">
+            <p class="error-message" id="passwordError"></p>
+
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" id="confirmPassword" name="confirmPassword">
+            <p class="error-message" id="confirmPasswordError"></p>
+
+            <label>Gender</label>
+            <div class="radio-group">
+                <label><input type="radio" name="gender" value="Male"> Male</label>
+                <label><input type="radio" name="gender" value="Female"> Female</label>
+                <label><input type="radio" name="gender" value="Other"> Other</label>
+            </div>
+            <p class="error-message" id="genderError"></p>
+
+            <label for="dietary">Dietary Preference</label>
+            <select id="dietary" name="dietary">
+                <option value="">Select dietary preference</option>
+                <option value="None">None</option>
+                <option value="Vegan">Vegan</option>
+                <option value="Halal">Halal</option>
+                <option value="Vegetarian">Vegetarian</option>
+            </select>
+            <p class="error-message" id="dietaryError"></p>
+
+            <label for="country">Country/Region</label>
+            <select id="country" name="country">
+                <option value="">Select country/region</option>
+                <option value="Australia">Australia</option>
+                <option value="Oman">Oman</option>
+                <option value="India">India</option>
+                <option value="Japan">Japan</option>
+                <option value="Other">Other</option>
+            </select>
+            <p class="error-message" id="countryError"></p>
+
+            <button type="submit" class="btn primary-btn">Register</button>
+        </form>
+
+        <div id="registerSuccess" class="result-box hidden">
+            <h2>Registration Successful</h2>
+            <p>Your account form has passed all validation checks.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 TasteHub Melbourne. Created for COS10005 Web Development Assignment 2.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
